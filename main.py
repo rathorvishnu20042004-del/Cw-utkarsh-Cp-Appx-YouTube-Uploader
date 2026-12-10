@@ -33,7 +33,7 @@ getstatusoutput(f"wget {photo1} -O 'photo.jpg'")
 photo = "photo.jpg"
 
 credit ="Alex:)™~" 
-OWNER = int(os.environ.get("OWNER", 7391074172)
+OWNER = int(os.environ.get("OWNER", "7391074172")
 try: 
     ADMINS=[] 
     for x in (os.environ.get("ADMINS", "7391074172").split()):  
