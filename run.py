@@ -6,7 +6,9 @@ import time
 from app import app
 
 bot = subprocess.Popen(
-    [sys.executable, "-u", "main.py"]
+    [sys.executable, "-u", "main.py"],
+    stdout=sys.stdout,
+    stderr=sys.stdout
 )
 
 print("Telegram bot process started, PID:", bot.pid, flush=True)
