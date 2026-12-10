@@ -33,19 +33,19 @@ getstatusoutput(f"wget {photo1} -O 'photo.jpg'")
 photo = "photo.jpg"
 
 credit ="Alex:)™~" 
-OWNER = int(os.environ.get("OWNER", 7068035738))
+OWNER = int(os.environ.get("OWNER", 7391074172)
 try: 
     ADMINS=[] 
-    for x in (os.environ.get("ADMINS", "7068035738").split()):  
+    for x in (os.environ.get("ADMINS", "7391074172").split()):  
         ADMINS.append(int(x)) 
 except ValueError: 
         raise Exception("Your Admins list does not contain valid integers.") 
 ADMINS.append(OWNER)
 
 bot = Client("bot",    
-   bot_token="7600938870:AAHAvGG5HXLlMmYzsV2qNIRZMckTtNj5fcQ",    
-   api_id= 25513009,    
-   api_hash= "33ace9b0779df4387a8ad8b7fbe6b050"
+   bot_token="9121756118:AAEIqnN0gb_kOiux4m3ajy0rb6b6bA49l40",    
+   api_id= 36953199,    
+   api_hash= "a3f90e212fd6d7e431010f5a54e70629"
 )
 
 @bot.on_message(filters.command(["start"]))    
